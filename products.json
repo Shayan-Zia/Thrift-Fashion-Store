@@ -1,0 +1,269 @@
+[
+  {
+    "id": "tf-001",
+    "name": "Navy Blue Top",
+    "category": "Top",
+    "size": "S",
+    "condition": "Excellent",
+    "price": 4200,
+    "discount": 20,
+    "stock": 3,
+    "description": "Polyester",
+    "image": "https://megathriftstore.pk/cdn/shop/files/SWT-9919_1000x.jpg?v=1786129903"
+  },
+  {
+    "id": "tf-002",
+    "name": "Blue Pull Bear",
+    "category": "Shirt",
+    "size": "L",
+    "condition": "Very Good",
+    "price": 2800,
+    "discount": 10,
+    "stock": 5,
+    "description": "Cotton",
+    "image": "https://megathriftstore.pk/cdn/shop/files/DS-1102_1000x.webp?v=1776452547"
+  },
+  {
+    "id": "tf-003",
+    "name": "Summer Women Top",
+    "category": "Top",
+    "size": "M",
+    "condition": "Excellent",
+    "price": 2400,
+    "discount": 15,
+    "stock": 2,
+    "description": "Polyester",
+    "image": "https://megathriftstore.pk/cdn/shop/files/SWT-9910_1000x.jpg?v=1786129891"
+  },
+  {
+    "id": "tf-004",
+    "name": "Black n White Maxi ",
+    "category": "Top",
+    "size": "S",
+    "condition": "Excellent",
+    "price": 2000,
+    "discount": 10,
+    "stock": 4,
+    "description": "Cotton",
+    "image": "https://megathriftstore.pk/cdn/shop/files/MF-6184_1000x.jpg?v=1786130373"
+  },
+  {
+    "id": "tf-005",
+    "name": "Black Leather Jacket",
+    "category": "Jacket",
+    "size": "L",
+    "condition": "Good",
+    "price": 300,
+    "discount": 5,
+    "stock": 6,
+    "description": "Leather",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjXL26Xd9nOfUSYcqGr7Xzk9MNg9drxDfGSt6-ypHwDg&s=10"
+  },
+  {
+    "id": "tf-006",
+    "name": "Adidas Trousers",
+    "category": "Trousers",
+    "size": "M",
+    "condition": "Very Good",
+    "price": 3600,
+    "discount": 22,
+    "stock": 10,
+    "description": "Polyester",
+    "image": "https://megathriftstore.pk/cdn/shop/files/MT-1217_1000x.jpg?v=1781951392"
+  },
+  {
+    "id": "tf-007",
+    "name": "Brown T Shirt",
+    "category": "Shirt",
+    "size": "S",
+    "condition": "Excellent",
+    "price": 1200,
+    "discount": 5,
+    "stock": 2,
+    "description": "Cotton",
+    "image": "https://megathriftstore.pk/cdn/shop/files/TP-2141_1000x.jpg?v=1784095662"
+  },
+  {
+    "id": "tf-008",
+    "name": "Checked Weekend Shirt",
+    "category": "Shirt",
+    "size": "S",
+    "condition": "Very Good",
+    "price": 1900,
+    "discount": 5,
+    "stock": 7,
+    "description": "Checked",
+    "image": "https://thumbs.dreamstime.com/b/men-s-shirt-isolated-white-background-plain-woven-classic-summer-indigo-pink-big-check-clipping-path-included-cotton-332195674.jpg"
+  },
+  {
+    "id": "tf-009",
+    "name": "Black Lawn Kurta",
+    "category": "Top",
+    "size": "M",
+    "condition": "Excellent",
+    "price": 4200,
+    "discount": 30,
+    "stock": 3,
+    "description": "Cotton",
+    "image": "https://megathriftstore.pk/cdn/shop/files/BK-7492_1000x.jpg?v=1785429996"
+  },
+  {
+    "id": "tf-010",
+    "name": "Formal Pant",
+    "category": "Pant",
+    "size": "L",
+    "condition": "Very Good",
+    "price": 2800,
+    "discount": 10,
+    "stock": 5,
+    "description": "Pant",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZitL7o3RHzERCKnDmSSSaENwkqVnB2Qmheg2l36a_wg&s=10"
+  },
+  {
+    "id": "tf-011",
+    "name": "Vintage Denim Shirt",
+    "category": "Shirt",
+    "size": "M",
+    "condition": "Excellent",
+    "price": 2400,
+    "discount": 10,
+    "stock": 2,
+    "description": "Denim",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQZ6fmSgP_EL5NJKdVqan2fMhvxsdN9YUceV8MF7mH3A&s=10"
+  },
+  {
+    "id": "tf-012",
+    "name": "GARAGE jeans",
+    "category": "Pant",
+    "size": "S",
+    "condition": "Excellent",
+    "price": 3100,
+    "discount": 10,
+    "stock": 10,
+    "description": "Cotton",
+    "image": "https://ybmbshop.com/cdn/shop/files/IMG_9685_1800x1800.jpg?v=1745907140"
+  },
+  {
+    "id": "tf-013",
+    "name": "Checked Shirt",
+    "category": "shirt",
+    "size": "M",
+    "condition": "Good",
+    "price": 2200,
+    "discount": 0,
+    "stock": 6,
+    "description": "Cotton",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPZhipvAiSFBJLc10kjrh0fMq_hz-LIqi0G9CZv19y4g&s=10"
+  },
+  {
+    "id": "tf-014",
+    "name": "Summer Women Kurta",
+    "category": "Top",
+    "size": "M",
+    "condition": "Very Good",
+    "price": 3600,
+    "discount": 25,
+    "stock": 2,
+    "description": "Cotton",
+    "image": "https://megathriftstore.pk/cdn/shop/files/BK-7439_1000x.jpg?v=1785429957"
+  },
+  {
+    "id": "tf-015",
+    "name": "White Jacket",
+    "category": "Jacket",
+    "size": "L",
+    "condition": "Excellent",
+    "price": 2000,
+    "discount": 10,
+    "stock": 2,
+    "description": "jacket",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt4JO5_DCLzNSa_NHxblFZNiPoes9m14MaQSTfG2dCkKpyIFMgMSPTw0A&s=10"
+  },
+  {
+    "id": "tf-016",
+    "name": "Bin Saeed Kurta",
+    "category": "Top",
+    "size": "S",
+    "condition": "Very Good",
+    "price": 2499,
+    "discount": 20,
+    "stock": 7,
+    "description": "Cotton",
+    "image": "https://megathriftstore.pk/cdn/shop/files/BK-7384_1000x.jpg?v=1785429911"
+  },
+  {
+    "id": "tf-017",
+    "name": "Men Jacket",
+    "category": "Jacket",
+    "size": "M",
+    "condition": "Good",
+    "price": 2200,
+    "discount": 0,
+    "stock": 6,
+    "description": "Cotton",
+    "image": "https://static.fursac.com/data/jacket-men-suit-jackets-faux-plain-carbon-blue-v3evip-fc36-d031-pld234966.1770630095.jpg"
+  },
+  {
+    "id": "tf-018",
+    "name": "Khadi Women Kurta",
+    "category": "Top",
+    "size": "M",
+    "condition": "Very Good",
+    "price": 3600,
+    "discount": 25,
+    "stock": 2,
+    "description": "Cotton",
+    "image": "https://megathriftstore.pk/cdn/shop/files/BK-7305_1000x.jpg?v=1785429849"
+  },
+  {
+    "id": "tf-019",
+    "name": "Formal Pant",
+    "category": "Pant",
+    "size": "L",
+    "condition": "Excellent",
+    "price": 2000,
+    "discount": 10,
+    "stock": 2,
+    "description": "formal",
+    "image": "https://cdn.plutosport.com/a/ProductMedia/Only%20&%20Sons/P.OS.PAN.1725/22038608-DEMITASSE_g1.jpg?profile=max_width_mobile"
+  },
+  {
+    "id": "tf-020",
+    "name": "Cargo",
+    "category": "Pant",
+    "size": "S",
+    "condition": "Very Good",
+    "price": 2499,
+    "discount": 20,
+    "stock": 7,
+    "description": "Cotton",
+    "image": "https://thumbs.dreamstime.com/b/cargo-pants-men-flat-isolated-white-background-cargo-pants-isolated-white-137439939.jpg"
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+]
